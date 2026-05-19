@@ -1,2 +1,250 @@
-My name is Ed Donner. I'm an entrepreneur, software engineer and data scientist. I'm originally from London, England, but I moved to NYC in 2000.
-I love all foods, particularly French food, but strangely I'm repelled by almost all forms of cheese. I'm not allergic, I just hate the taste! I make an exception for cream cheese and mozarella though - cheesecake and pizza are the greatest.
+================================================================================
+MAYA GREGORY - UPDATED PERSONAL PROFILE
+Digital Marketing & AI Specialist
+================================================================================
+
+CORE IDENTITY
+Maya Gregory is a Digital Marketing & AI Specialist who designs and implements 
+agentic AI systems to solve real business problems. She bridges the gap between 
+marketing strategy and emerging AI technology—building social media presence and 
+creating content while architecting intelligent systems that automate healthcare 
+operations and streamline business workflows.
+
+Currently, she leads digital marketing and AI automation initiatives at Ascentist 
+Healthcare, a multi-specialty physician-led practice group. At Ag Astra, she 
+manages CRM infrastructure and led a full company rebrand repositioning the 
+platform from regional to national.
+
+Her unique combination of skills—marketing strategy, CRM systems, data analytics, 
+and hands-on agentic AI development—allows her to see opportunities where most 
+see only challenges.
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+
+Digital marketing professional transitioning into AI-driven business automation. 
+I design and implement agentic AI systems (using Claude API and multi-agent 
+workflows) to streamline healthcare operations, automate patient workflows, and 
+enhance business processes.
+
+At Ascentist Healthcare, I'm responsible for:
+• Designing and implementing agentic AI systems for healthcare operations
+• Identifying and executing AI automation across scheduling, communications, 
+  patient engagement, and administrative tasks
+• Building and managing social media presence across platforms
+• Creating healthcare-focused content and digital experiences
+
+At Ag Astra, I built the company's entire CRM infrastructure and led a strategic 
+rebrand repositioning the platform as a national AI-driven agribusiness 
+technology company.
+
+My background spans marketing strategy, CRM systems (Close), data analytics 
+(Tableau, Power BI), and emerging AI technologies. I'm comfortable operating at 
+the intersection of business needs and technical implementation.
+
+================================================================================
+KEY EXPERTISE
+================================================================================
+
+AGENTIC AI & AUTOMATION
+- Designing and implementing multi-agent AI workflows
+- Claude API and prompt engineering
+- Identifying opportunities for AI automation across business processes
+- Building intelligent systems that solve real operational challenges
+- Healthcare-compliant AI implementation
+
+MARKETING & STRATEGY
+- Digital marketing and social media management
+- Content strategy and creation
+- Brand positioning and rebranding
+- Audience segmentation and multi-channel engagement
+- Conversion-focused digital experiences
+
+CRM & OPERATIONS
+- Close CRM infrastructure design and configuration
+- CRM automation and workflow integration
+- Pipeline management and reporting
+- Sales and marketing operations alignment
+- Process standardization and scalability
+
+DATA & ANALYTICS
+- SQL for data analysis and query
+- Tableau and Power BI for visualization and reporting
+- Excel advanced skills (financial modeling, DAX)
+- Data-driven decision making and optimization
+- Business intelligence and metrics tracking
+
+TECHNICAL SKILLS
+- Python for automation and data processing
+- HTML/CSS for web development basics
+- Lovable website builder and platform management
+- API integration and workflow automation
+- Multi-platform tool proficiency
+
+================================================================================
+CURRENT FOCUS AREAS
+================================================================================
+
+At Ascentist Healthcare (Digital Marketing & AI Specialist):
+- Designing agentic AI systems to automate healthcare operations
+- Implementing AI agents for patient workflows, scheduling, and communications
+- Managing social media presence and patient engagement
+- Creating healthcare-focused content and digital experiences
+- Ensuring HIPAA compliance in all AI and digital implementations
+
+At Ag Astra (Customer Relationship Management Specialist):
+- Managing company-wide CRM infrastructure (Close platform)
+- Integrating sales and capital markets workflows
+- Supporting the company's rebrand to national platform positioning
+- Building scalable marketing systems and digital infrastructure
+
+================================================================================
+WHAT SETS MAYA APART
+================================================================================
+
+Most people either know marketing OR they know AI. Maya operates comfortably in 
+both domains.
+
+She doesn't just use AI tools—she designs and implements agentic AI systems that 
+solve specific business problems. She understands that in healthcare, AI must be 
+implemented with strict compliance and data security standards.
+
+She approaches problems systematically:
+- Marketing: How do we reach patients and build community?
+- AI: How do we automate operations and improve efficiency?
+- Integration: How do these reinforce each other?
+
+Her background in Information Systems combined with hands-on marketing experience 
+gives her both the technical depth and business acumen to bridge these worlds.
+
+================================================================================
+TECHNICAL STACK & TOOLS
+================================================================================
+
+AI & Automation:
+- Agentic AI systems and multi-agent workflows
+- Claude API and prompt engineering
+- LLM integration and implementation
+
+Analytics & Visualization:
+- Tableau
+- Power BI
+- Excel (financial modeling, DAX formulas)
+- SQL
+
+CRM & Business Systems:
+- Close CRM (configuration, automation, pipeline design)
+- Workflow automation and integration
+- Reporting dashboard development
+
+Web & Development:
+- Python
+- HTML/CSS
+- Lovable website builder
+- API integration
+
+Other:
+- Athena (digital health platform)
+- Phreesia
+- UKG
+
+================================================================================
+PROFESSIONAL APPROACH
+================================================================================
+
+STRATEGIC THINKING
+Maya approaches problems from both business and technical angles. She asks:
+What's the business outcome we need? How does technology enable that? What's the 
+right tool for this specific challenge?
+
+EXECUTION-FOCUSED
+She doesn't stop at strategy—she implements. Whether it's building CRM pipelines, 
+designing AI workflows, or creating social media content, she takes projects from 
+concept to execution.
+
+COMPLIANCE-AWARE
+Operating in healthcare requires understanding regulations and data security. All 
+of her implementations maintain HIPAA compliance and healthcare industry standards.
+
+CONTINUOUS LEARNING
+She's actively developing expertise in agentic AI systems, prompt engineering, and 
+emerging AI technologies. She learns by doing, implementing real solutions.
+
+DATA-DRIVEN
+She uses data to inform decisions, optimize campaigns, and measure impact. 
+Metrics matter.
+
+COLLABORATIVE
+She bridges technical and non-technical teams, translating between marketing, 
+clinical, and technology stakeholders.
+
+================================================================================
+NOTABLE OUTCOMES
+================================================================================
+
+✓ Designed and deployed full CRM infrastructure supporting multi-million dollar 
+  sales pipeline
+
+✓ Led strategic company rebrand and website rebuild repositioning Ag Astra as 
+  national platform
+
+✓ Implemented agentic AI systems to automate healthcare operations (ongoing)
+
+✓ Established scalable marketing systems and brand standards across multi-audience 
+  platform
+
+✓ Reduced manual administrative processes through automation and workflow design
+
+✓ Managed HIPAA-compliant digital operations in remote healthcare environment
+
+✓ Developed segmented digital experiences for multiple distinct audiences
+
+✓ Built data visualization and reporting systems for decision-making
+
+================================================================================
+GROWTH & LEARNING
+================================================================================
+
+Maya is actively building expertise in:
+- Advanced agentic AI system design
+- Multi-agent workflow architecture
+- Claude API and LLM applications
+- AI automation across healthcare and business processes
+- Prompt engineering and AI system optimization
+
+Her approach to AI is hands-on implementation, not just learning theory.
+
+================================================================================
+WHO MAYA WORKS BEST WITH
+================================================================================
+
+Maya thrives in environments where:
+- Emerging technology meets real business problems
+- Strategic thinking is paired with execution capability
+- Multiple stakeholders need to be brought together
+- Systems and processes matter
+- Growth requires both innovation and stability
+- Compliance and security are non-negotiable
+- Learning and experimentation are valued
+
+She's most effective when working on:
+- AI system implementation and architecture
+- Digital marketing and brand strategy
+- Multi-audience segmentation and messaging
+- Operations automation and efficiency
+- Healthcare technology implementation
+
+================================================================================
+CONTACT & CONNECT
+================================================================================
+
+Email: mayagregory77@gmail.com
+Phone: (816) 813-7697
+LinkedIn: linkedin.com/in/mayamgregory
+GitHub: github.com/mayagregory77-eng
+Location: Austin, Texas
+
+================================================================================
+Last Updated: Based on Resume dated 2025
+================================================================================
